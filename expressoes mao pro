@@ -1,0 +1,222 @@
+
+frontend\assets\main-nu7uwxNJ.js:1924:`},1670:i=>{i.exports=__WEBPACK_EXTERNAL_MODULE__1670__},7067:()=>{},1296:()=>{},1384:()=>{},3993:()=>{},908:()=>{},6953:()=>{},9925:()=>{},2806:()=>{},6449:()=>{},2850:(
+)=>{},5381:()=>{},5686:(i,o,s)=>{s.r(o),s.d(o,{flatbuffers:()=>a});var
+a={};a.Offset,a.Table,a.SIZEOF_SHORT=2,a.SIZEOF_INT=4,a.FILE_IDENTIFIER_LENGTH=4,a.SIZE_PREFIX_LENGTH=4,a.Encoding={UTF8_BYTES:1,UTF16_STRING:2},a.int32=new Int32Array(2),a.float32=new
+Float32Array(a.int32.buffer),a.float64=new Float64Array(a.int32.buffer),a.isLittleEndian=new Uint16Array(new
+Uint8Array([1,0]).buffer)[0]===1,a.Long=function(_,$){this.low=0|_,this.high=0|$},a.Long.create=function(_,$){return _==0&&$==0?a.Long.ZERO:new
+a.Long(_,$)},a.Long.prototype.toFloat64=function(){return(this.low>>>0)+4294967296*this.high},a.Long.prototype.equals=function(_){return this.low==_.low&&this.high==_.high},a.Long.ZERO=new
+a.Long(0,0),a.Builder=function(_){if(_)$=_;else var $=1024;this.bb=a.ByteBuffer.allocate($),this.space=$,this.minalign=1,this.vtable=null,this.vtable_in_use=0,this.isNested=!1,this.object_start=0,this.vtables
+=[],this.vector_num_elems=0,this.force_defaults=!1},a.Builder.prototype.clear=function(){this.bb.clear(),this.space=this.bb.capacity(),this.minalign=1,this.vtable=null,this.vtable_in_use=0,this.isNested=!1,th
+is.object_start=0,this.vtables=[],this.vector_num_elems=0,this.force_defaults=!1},a.Builder.prototype.forceDefaults=function(_){this.force_defaults=_},a.Builder.prototype.dataBuffer=function(){return
+this.bb},a.Builder.prototype.asUint8Array=function(){return
+this.bb.bytes().subarray(this.bb.position(),this.bb.position()+this.offset())},a.Builder.prototype.prep=function(_,$){_>this.minalign&&(this.minalign=_);for(var
+_e=1+~(this.bb.capacity()-this.space+$)&_-1;this.space<_e+_+$;){var
+tt=this.bb.capacity();this.bb=a.Builder.growByteBuffer(this.bb),this.space+=this.bb.capacity()-tt}this.pad(_e)},a.Builder.prototype.pad=function(_){for(var $=0;$<_;$++)this.bb.writeInt8(--this.space,0)},a.Bui
+lder.prototype.writeInt8=function(_){this.bb.writeInt8(this.space-=1,_)},a.Builder.prototype.writeInt16=function(_){this.bb.writeInt16(this.space-=2,_)},a.Builder.prototype.writeInt32=function(_){this.bb.writ
+eInt32(this.space-=4,_)},a.Builder.prototype.writeInt64=function(_){this.bb.writeInt64(this.space-=8,_)},a.Builder.prototype.writeFloat32=function(_){this.bb.writeFloat32(this.space-=4,_)},a.Builder.prototype
+.writeFloat64=function(_){this.bb.writeFloat64(this.space-=8,_)},a.Builder.prototype.addInt8=function(_){this.prep(1,0),this.writeInt8(_)},a.Builder.prototype.addInt16=function(_){this.prep(2,0),this.writeInt
+16(_)},a.Builder.prototype.addInt32=function(_){this.prep(4,0),this.writeInt32(_)},a.Builder.prototype.addInt64=function(_){this.prep(8,0),this.writeInt64(_)},a.Builder.prototype.addFloat32=function(_){this.p
+rep(4,0),this.writeFloat32(_)},a.Builder.prototype.addFloat64=function(_){this.prep(8,0),this.writeFloat64(_)},a.Builder.prototype.addFieldInt8=function(_,$,_e){(this.force_defaults||$!=_e)&&(this.addInt8($),
+this.slot(_))},a.Builder.prototype.addFieldInt16=function(_,$,_e){(this.force_defaults||$!=_e)&&(this.addInt16($),this.slot(_))},a.Builder.prototype.addFieldInt32=function(_,$,_e){(this.force_defaults||$!=_e)
+&&(this.addInt32($),this.slot(_))},a.Builder.prototype.addFieldInt64=function(_,$,_e){!this.force_defaults&&$.equals(_e)||(this.addInt64($),this.slot(_))},a.Builder.prototype.addFieldFloat32=function(_,$,_e){
+(this.force_defaults||$!=_e)&&(this.addFloat32($),this.slot(_))},a.Builder.prototype.addFieldFloat64=function(_,$,_e){(this.force_defaults||$!=_e)&&(this.addFloat64($),this.slot(_))},a.Builder.prototype.addFi
+eldOffset=function(_,$,_e){(this.force_defaults||$!=_e)&&(this.addOffset($),this.slot(_))},a.Builder.prototype.addFieldStruct=function(_,$,_e){$!=_e&&(this.nested($),this.slot(_))},a.Builder.prototype.nested=
+function(_){if(_!=this.offset())throw new Error("FlatBuffers: struct must be serialized inline.")},a.Builder.prototype.notNested=function(){if(this.isNested)throw new Error("FlatBuffers: object serialization
+must not be nested.")},a.Builder.prototype.slot=function(_){this.vtable[_]=this.offset()},a.Builder.prototype.offset=function(){return this.bb.capacity()-this.space},a.Builder.growByteBuffer=function(_){var
+$=_.capacity();if(3221225472&$)throw new Error("FlatBuffers: cannot grow buffer beyond 2 gigabytes.");var _e=$<<1,tt=a.ByteBuffer.allocate(_e);return tt.setPosition(_e-$),tt.bytes().set(_.bytes(),_e-$),tt},a.
+Builder.prototype.addOffset=function(_){this.prep(a.SIZEOF_INT,0),this.writeInt32(this.offset()-_+a.SIZEOF_INT)},a.Builder.prototype.startObject=function(_){this.notNested(),this.vtable==null&&(this.vtable=[]
+),this.vtable_in_use=_;for(var $=0;$<_;$++)this.vtable[$]=0;this.isNested=!0,this.object_start=this.offset()},a.Builder.prototype.endObject=function(){if(this.vtable==null||!this.isNested)throw new
+Error("FlatBuffers: endObject called without startObject");this.addInt32(0);for(var _=this.offset(),$=this.vtable_in_use-1;$>=0&&this.vtable[$]==0;$--);for(var
+_e=$+1;$>=0;$--)this.addInt16(this.vtable[$]!=0?_-this.vtable[$]:0);this.addInt16(_-this.object_start);var tt=(_e+2)*a.SIZEOF_SHORT;this.addInt16(tt);var
+st=0,it=this.space;e:for($=0;$<this.vtables.length;$++){var nt=this.bb.capacity()-this.vtables[$];if(tt==this.bb.readInt16(nt)){for(var
+et=a.SIZEOF_SHORT;et<tt;et+=a.SIZEOF_SHORT)if(this.bb.readInt16(it+et)!=this.bb.readInt16(nt+et))continue e;st=this.vtables[$];break}}return st?(this.space=this.bb.capacity()-_,this.bb.writeInt32(this.space,s
+t-_)):(this.vtables.push(this.offset()),this.bb.writeInt32(this.bb.capacity()-_,this.offset()-_)),this.isNested=!1,_},a.Builder.prototype.finish=function(_,$,_e){var tt=_e?a.SIZE_PREFIX_LENGTH:0;if($){var
+st=$;if(this.prep(this.minalign,a.SIZEOF_INT+a.FILE_IDENTIFIER_LENGTH+tt),st.length!=a.FILE_IDENTIFIER_LENGTH)throw new Error("FlatBuffers: file identifier must be length "+a.FILE_IDENTIFIER_LENGTH);for(var i
+t=a.FILE_IDENTIFIER_LENGTH-1;it>=0;it--)this.writeInt8(st.charCodeAt(it))}this.prep(this.minalign,a.SIZEOF_INT+tt),this.addOffset(_),tt&&this.addInt32(this.bb.capacity()-this.space),this.bb.setPosition(this.s
+pace)},a.Builder.prototype.finishSizePrefixed=function(_,$){this.finish(_,$,!0)},a.Builder.prototype.requiredField=function(_,$){var
+_e=this.bb.capacity()-_,tt=_e-this.bb.readInt32(_e);if(this.bb.readInt16(tt+$)==0)throw new Error("FlatBuffers: field "+$+" must be
+set")},a.Builder.prototype.startVector=function(_,$,_e){this.notNested(),this.vector_num_elems=$,this.prep(a.SIZEOF_INT,_*$),this.prep(_e,_*$)},a.Builder.prototype.endVector=function(){return
+this.writeInt32(this.vector_num_elems),this.offset()},a.Builder.prototype.createString=function(_){if(_ instanceof Uint8Array)var $=_;else{$=[];for(var _e=0;_e<_.length;){var tt,st=_.charCodeAt(_e++);(tt=st<5
+5296||st>=56320?st:(st<<10)+_.charCodeAt(_e++)+-56613888)<128?$.push(tt):(tt<2048?$.push(tt>>6&31|192):(tt<65536?$.push(tt>>12&15|224):$.push(tt>>18&7|240,tt>>12&63|128),$.push(tt>>6&63|128)),$.push(63&tt|128
+))}}this.addInt8(0),this.startVector(1,$.length,1),this.bb.setPosition(this.space-=$.length),_e=0;for(var it=this.space,nt=this.bb.bytes();_e<$.length;_e++)nt[it++]=$[_e];return
+this.endVector()},a.Builder.prototype.createLong=function(_,$){return a.Long.create(_,$)},a.ByteBuffer=function(_){this.bytes_=_,this.position_=0},a.ByteBuffer.allocate=function(_){return new
+a.ByteBuffer(new Uint8Array(_))},a.ByteBuffer.prototype.clear=function(){this.position_=0},a.ByteBuffer.prototype.bytes=function(){return this.bytes_},a.ByteBuffer.prototype.position=function(){return
+this.position_},a.ByteBuffer.prototype.setPosition=function(_){this.position_=_},a.ByteBuffer.prototype.capacity=function(){return this.bytes_.length},a.ByteBuffer.prototype.readInt8=function(_){return
+this.readUint8(_)<<24>>24},a.ByteBuffer.prototype.readUint8=function(_){return this.bytes_[_]},a.ByteBuffer.prototype.readInt16=function(_){return
+this.readUint16(_)<<16>>16},a.ByteBuffer.prototype.readUint16=function(_){return this.bytes_[_]|this.bytes_[_+1]<<8},a.ByteBuffer.prototype.readInt32=function(_){return
+this.bytes_[_]|this.bytes_[_+1]<<8|this.bytes_[_+2]<<16|this.bytes_[_+3]<<24},a.ByteBuffer.prototype.readUint32=function(_){return this.readInt32(_)>>>0},a.ByteBuffer.prototype.readInt64=function(_){return
+new a.Long(this.readInt32(_),this.readInt32(_+4))},a.ByteBuffer.prototype.readUint64=function(_){return new
+a.Long(this.readUint32(_),this.readUint32(_+4))},a.ByteBuffer.prototype.readFloat32=function(_){return a.int32[0]=this.readInt32(_),a.float32[0]},a.ByteBuffer.prototype.readFloat64=function(_){return a.int32[
+a.isLittleEndian?0:1]=this.readInt32(_),a.int32[a.isLittleEndian?1:0]=this.readInt32(_+4),a.float64[0]},a.ByteBuffer.prototype.writeInt8=function(_,$){this.bytes_[_]=$},a.ByteBuffer.prototype.writeUint8=funct
+ion(_,$){this.bytes_[_]=$},a.ByteBuffer.prototype.writeInt16=function(_,$){this.bytes_[_]=$,this.bytes_[_+1]=$>>8},a.ByteBuffer.prototype.writeUint16=function(_,$){this.bytes_[_]=$,this.bytes_[_+1]=$>>8},a.By
+teBuffer.prototype.writeInt32=function(_,$){this.bytes_[_]=$,this.bytes_[_+1]=$>>8,this.bytes_[_+2]=$>>16,this.bytes_[_+3]=$>>24},a.ByteBuffer.prototype.writeUint32=function(_,$){this.bytes_[_]=$,this.bytes_[
+_+1]=$>>8,this.bytes_[_+2]=$>>16,this.bytes_[_+3]=$>>24},a.ByteBuffer.prototype.writeInt64=function(_,$){this.writeInt32(_,$.low),this.writeInt32(_+4,$.high)},a.ByteBuffer.prototype.writeUint64=function(_,$){
+this.writeUint32(_,$.low),this.writeUint32(_+4,$.high)},a.ByteBuffer.prototype.writeFloat32=function(_,$){a.float32[0]=$,this.writeInt32(_,a.int32[0])},a.ByteBuffer.prototype.writeFloat64=function(_,$){a.floa
+t64[0]=$,this.writeInt32(_,a.int32[a.isLittleEndian?0:1]),this.writeInt32(_+4,a.int32[a.isLittleEndian?1:0])},a.ByteBuffer.prototype.getBufferIdentifier=function(){if(this.bytes_.length<this.position_+a.SIZEO
+F_INT+a.FILE_IDENTIFIER_LENGTH)throw new Error("FlatBuffers: ByteBuffer is too short to contain an identifier.");for(var
+_="",$=0;$<a.FILE_IDENTIFIER_LENGTH;$++)_+=String.fromCharCode(this.readInt8(this.position_+a.SIZEOF_INT+$));return _},a.ByteBuffer.prototype.__offset=function(_,$){var _e=_-this.readInt32(_);return
+$<this.readInt16(_e)?this.readInt16(_e+$):0},a.ByteBuffer.prototype.__union=function(_,$){return
+_.bb_pos=$+this.readInt32($),_.bb=this,_},a.ByteBuffer.prototype.__string=function(_,$){_+=this.readInt32(_);var _e=this.readInt32(_),tt="",st=0;if(_+=a.SIZEOF_INT,$===a.Encoding.UTF8_BYTES)return
+this.bytes_.subarray(_,_+_e);for(;st<_e;){var it,nt=this.readUint8(_+st++);if(nt<192)it=nt;else{var et=this.readUint8(_+st++);if(nt<224)it=(31&nt)<<6|63&et;else{var j=this.readUint8(_+st++);it=nt<240?(15&nt)<
+<12|(63&et)<<6|63&j:(7&nt)<<18|(63&et)<<12|(63&j)<<6|63&this.readUint8(_+st++)}}it<65536?tt+=String.fromCharCode(it):(it-=65536,tt+=String.fromCharCode(55296+(it>>10),56320+(1023&it)))}return
+tt},a.ByteBuffer.prototype.__indirect=function(_){return _+this.readInt32(_)},a.ByteBuffer.prototype.__vector=function(_){return
+_+this.readInt32(_)+a.SIZEOF_INT},a.ByteBuffer.prototype.__vector_len=function(_){return
+this.readInt32(_+this.readInt32(_))},a.ByteBuffer.prototype.__has_identifier=function(_){if(_.length!=a.FILE_IDENTIFIER_LENGTH)throw new Error("FlatBuffers: file identifier must be length
+"+a.FILE_IDENTIFIER_LENGTH);for(var
+$=0;$<a.FILE_IDENTIFIER_LENGTH;$++)if(_.charCodeAt($)!=this.readInt8(this.position_+a.SIZEOF_INT+$))return!1;return!0},a.ByteBuffer.prototype.createLong=function(_,$){return
+a.Long.create(_,$)}}},__webpack_module_cache__={};function __webpack_require__(i){var o=__webpack_module_cache__[i];if(o!==void 0)return o.exports;var s=__webpack_module_cache__[i]={exports:{}};return
+__webpack_modules__[i].call(s.exports,s,s.exports,__webpack_require__),s.exports}__webpack_require__.n=i=>{var o=i&&i.__esModule?()=>i.default:()=>i;return
+__webpack_require__.d(o,{a:o}),o},__webpack_require__.d=(i,o)=>{for(var s in
+o)__webpack_require__.o(o,s)&&!__webpack_require__.o(i,s)&&Object.defineProperty(i,s,{enumerable:!0,get:o[s]})},__webpack_require__.g=function(){if(typeof globalThis=="object")return globalThis;try{return
+this||new Function("return this")()}catch{if(typeof window=="object")return window}}(),__webpack_require__.o=(i,o)=>Object.prototype.hasOwnProperty.call(i,o),__webpack_require__.r=i=>{typeof
+Symbol<"u"&&Symbol.toStringTag&&Object.defineProperty(i,Symbol.toStringTag,{value:"Module"}),Object.defineProperty(i,"__esModule",{value:!0})};var __webpack_exports__=__webpack_require__(6018);return
+__webpack_exports__})())})(ortWeb_min);var ortWeb_minExports=ortWeb_min.exports,models={},common$2={};Object.defineProperty(common$2,"__esModule",{value:!0});var
+legacy={},_a$1;Object.defineProperty(legacy,"__esModule",{value:!0});legacy.SileroLegacy=void 0;const logging_1$2=logging;class
+SileroLegacy{constructor(o,s,a,_,$){this.ortInstance=o,this._session=s,this._h=a,this._c=_,this._sr=$,this.reset_state=()=>{const _e=Array(128).fill(0);this._h=new
+this.ortInstance.Tensor("float32",_e,[2,1,64]),this._c=new this.ortInstance.Tensor("float32",_e,[2,1,64])},this.process=async _e=>{var j;const st={input:new
+this.ortInstance.Tensor("float32",_e,[1,_e.length]),h:this._h,c:this._c,sr:this._sr},it=await this._session.run(st);this._h=it.hn,this._c=it.cn;const[nt]=(j=it.output)==null?void
+0:j.data;return{notSpeech:1-nt,isSpeech:nt}}}}legacy.SileroLegacy=SileroLegacy;_a$1=SileroLegacy;SileroLegacy.new=async(i,o)=>{logging_1$2.log.debug("initializing vad");const s=await o(),a=await
+i.InferenceSession.create(s),_=new i.Tensor("int64",[16000n]),$=Array(2*64).fill(0),_e=new i.Tensor("float32",$,[2,1,64]),tt=new i.Tensor("float32",$,[2,1,64]);return logging_1$2.log.debug("vad is
+initialized"),new _a$1(i,a,_e,tt,_)};var v5={},_a;Object.defineProperty(v5,"__esModule",{value:!0});v5.SileroV5=void 0;const logging_1$1=logging;function getNewState(i){const o=Array(256).fill(0);return new
+i.Tensor("float32",o,[2,1,128])}class
+SileroV5{constructor(o,s,a,_){this._session=o,this._state=s,this._sr=a,this.ortInstance=_,this.reset_state=()=>{this._state=getNewState(this.ortInstance)},this.process=async $=>{var et;const tt={input:new
+this.ortInstance.Tensor("float32",$,[1,$.length]),state:this._state,sr:this._sr},st=await this._session.run(tt);this._state=st.stateN;const[it]=(et=st.output)==null?void
+0:et.data;return{notSpeech:1-it,isSpeech:it}}}}v5.SileroV5=SileroV5;_a=SileroV5;SileroV5.new=async(i,o)=>{logging_1$1.log.debug("Loading VAD...");const s=await o(),a=await i.InferenceSession.create(s),_=new
+i.Tensor("int64",[16000n]),$=getNewState(i);return logging_1$1.log.debug("...finished loading VAD"),new _a(a,$,_,i)};(function(i){var
+o=commonjsGlobal&&commonjsGlobal.__createBinding||(Object.create?function($,_e,tt,st){st===void 0&&(st=tt);var it=Object.getOwnPropertyDescriptor(_e,tt);(!it||("get"in
+it?!_e.__esModule:it.writable||it.configurable))&&(it={enumerable:!0,get:function(){return _e[tt]}}),Object.defineProperty($,st,it)}:function($,_e,tt,st){st===void
+0&&(st=tt),$[st]=_e[tt]}),s=commonjsGlobal&&commonjsGlobal.__exportStar||function($,_e){for(var tt in
+$)tt!=="default"&&!Object.prototype.hasOwnProperty.call(_e,tt)&&o(_e,$,tt)};Object.defineProperty(i,"__esModule",{value:!0}),i.SileroV5=i.SileroLegacy=void 0,s(common$2,i);var
+a=legacy;Object.defineProperty(i,"SileroLegacy",{enumerable:!0,get:function(){return a.SileroLegacy}});var _=v5;Object.defineProperty(i,"SileroV5",{enumerable:!0,get:function(){return
+_.SileroV5}})})(models);var resampler={};Object.defineProperty(resampler,"__esModule",{value:!0});resampler.Resampler=void 0;const logging_1=logging;class
+Resampler{constructor(o){this.options=o,this.process=s=>{const a=[];for(const _ of s)for(this.inputBuffer.push(_);this.hasEnoughDataForFrame();){const $=this.generateOutputFrame();a.push($)}return
+a},o.nativeSampleRate<16e3&&logging_1.log.error("nativeSampleRate is too low. Should have 16000 = targetSampleRate <= nativeSampleRate"),this.inputBuffer=[]}async*stream(o){for(const s of
+o)for(this.inputBuffer.push(s);this.hasEnoughDataForFrame();)yield this.generateOutputFrame()}hasEnoughDataForFrame(){return
+this.inputBuffer.length*this.options.targetSampleRate/this.options.nativeSampleRate>=this.options.targetFrameSize}generateOutputFrame(){const o=new Float32Array(this.options.targetFrameSize);let
+s=0,a=0;for(;s<this.options.targetFrameSize;){let _=0,$=0;for(;a<Math.min(this.inputBuffer.length,(s+1)*this.options.nativeSampleRate/this.options.targetSampleRate);){const _e=this.inputBuffer[a];_e!==void
+0&&(_+=_e,$++),a++}o[s]=_/$,s++}return this.inputBuffer=this.inputBuffer.slice(a),o}}resampler.Resampler=Resampler;(function(i){var
+o=commonjsGlobal&&commonjsGlobal.__createBinding||(Object.create?function(j,rt,ot,at){at===void 0&&(at=ot);var lt=Object.getOwnPropertyDescriptor(rt,ot);(!lt||("get"in
+lt?!rt.__esModule:lt.writable||lt.configurable))&&(lt={enumerable:!0,get:function(){return rt[ot]}}),Object.defineProperty(j,at,lt)}:function(j,rt,ot,at){at===void 0&&(at=ot),j[at]=rt[ot]}),s=commonjsGlobal&&
+commonjsGlobal.__setModuleDefault||(Object.create?function(j,rt){Object.defineProperty(j,"default",{enumerable:!0,value:rt})}:function(j,rt){j.default=rt}),a=commonjsGlobal&&commonjsGlobal.__importStar||funct
+ion(j){if(j&&j.__esModule)return j;var rt={};if(j!=null)for(var ot in j)ot!=="default"&&Object.prototype.hasOwnProperty.call(j,ot)&&o(rt,j,ot);return
+s(rt,j),rt};Object.defineProperty(i,"__esModule",{value:!0}),i.NonRealTimeVAD=i.defaultNonRealTimeVADOptions=void 0;const
+_=a(ortWeb_minExports),$=assetPath,_e=defaultModelFetcher$1,tt=frameProcessor,st=messages,it=models,nt=resampler;i.defaultNonRealTimeVADOptions={...tt.defaultLegacyFrameProcessorOptions,ortConfig:void
+0,modelURL:$.baseAssetPath+"silero_vad_legacy.onnx",modelFetcher:_e.defaultModelFetcher};class et{static async new(rt={}){const
+ot={...i.defaultNonRealTimeVADOptions,...rt};(0,tt.validateOptions)(ot),ot.ortConfig!==void 0&&ot.ortConfig(_);const at=()=>ot.modelFetcher(ot.modelURL),lt=await it.SileroLegacy.new(_,at),ut=new tt.FrameProce
+ssor(lt.process,lt.reset_state,{frameSamples:ot.frameSamples,positiveSpeechThreshold:ot.positiveSpeechThreshold,negativeSpeechThreshold:ot.negativeSpeechThreshold,redemptionFrames:ot.redemptionFrames,preSpeec
+hPadFrames:ot.preSpeechPadFrames,minSpeechFrames:ot.minSpeechFrames,submitUserSpeechOnPause:ot.submitUserSpeechOnPause});return ut.resume(),new
+this(at,_,ot,ut)}constructor(rt,ot,at,lt){this.modelFetcher=rt,this.ort=ot,this.options=at,this.frameProcessor=lt}async*run(rt,ot){const
+at={nativeSampleRate:ot,targetSampleRate:16e3,targetFrameSize:this.options.frameSamples},lt=new nt.Resampler(at);let ut=0,ct=0,dt=0,ft=[];for await(const yt of lt.stream(rt)){await
+this.frameProcessor.process(yt,mt=>{ft.push(mt)});for(const mt of ft)switch(mt.msg){case st.Message.SpeechStart:ut=dt*this.options.frameSamples/16;break;case
+st.Message.SpeechEnd:ct=(dt+1)*this.options.frameSamples/16,yield{audio:mt.audio,start:ut,end:ct};break}dt++}const{msg:ht,audio:bt}=this.frameProcessor.endSegment(yt=>{ft.push(yt)});for(const yt of
+ft)switch(yt.msg){case st.Message.SpeechEnd:yield{audio:yt.audio,start:ut,end:dt*this.options.frameSamples/16}}}}i.NonRealTimeVAD=et})(nonRealTimeVad);var
+utils={};Object.defineProperty(utils,"__esModule",{value:!0});utils.audioFileToArray=utils.encodeWAV=utils.arrayBufferToBase64=utils.minFramesForTargetMS=void 0;function
+minFramesForTargetMS(i,o,s=16e3){return Math.ceil(i*s/1e3/o)}utils.minFramesForTargetMS=minFramesForTargetMS;function arrayBufferToBase64(i){const o=new Uint8Array(i),s=o.byteLength,a=new Array(s);for(var
+_=0;_<s;_++){const $=o[_];if($===void 0)break;a[_]=String.fromCharCode($)}return btoa(a.join(""))}utils.arrayBufferToBase64=arrayBufferToBase64;function encodeWAV(i,o=3,s=16e3,a=1,_=32){var
+$=_/8,_e=a*$,tt=new ArrayBuffer(44+i.length*$),st=new DataView(tt);return writeString(st,0,"RIFF"),st.setUint32(4,36+i.length*$,!0),writeString(st,8,"WAVE"),writeString(st,12,"fmt "),st.setUint32(16,16,!0),st
+.setUint16(20,o,!0),st.setUint16(22,a,!0),st.setUint32(24,s,!0),st.setUint32(28,s*_e,!0),st.setUint16(32,_e,!0),st.setUint16(34,_,!0),writeString(st,36,"data"),st.setUint32(40,i.length*$,!0),o===1?floatTo16Bi
+tPCM(st,44,i):writeFloat32(st,44,i),tt}utils.encodeWAV=encodeWAV;function writeFloat32(i,o,s){for(var a=0;a<s.length;a++,o+=4)i.setFloat32(o,s[a],!0)}function floatTo16BitPCM(i,o,s){for(var
+a=0;a<s.length;a++,o+=2){var _=Math.max(-1,Math.min(1,s[a]));i.setInt16(o,_<0?_*32768:_*32767,!0)}}function writeString(i,o,s){for(var a=0;a<s.length;a++)i.setUint8(o+a,s.charCodeAt(a))}async function
+audioFileToArray(i){const o=new OfflineAudioContext(1,1,44100),s=new FileReader;let a=null;if(await new Promise(_e=>{s.addEventListener("loadend",tt=>{const
+st=s.result;o.decodeAudioData(st,it=>{a=it,o.startRendering().then(nt=>{console.log("Rendering completed successfully"),_e()}).catch(nt=>{console.error(`Rendering failed: ${nt}`)})},it=>{console.log(`Error
+with decoding audio data: ${it}`)})}),s.readAsArrayBuffer(i)}),a===null)throw Error("some shit");let _=a,$=new Float32Array(_.length);for(let _e=0;_e<_.length;_e++)for(let
+tt=0;tt<_.numberOfChannels;tt++)$[_e]+=_.getChannelData(tt)[_e];return{audio:$,sampleRate:_.sampleRate}}utils.audioFileToArray=audioFileToArray;var realTimeVad={};(function(i){var
+o=commonjsGlobal&&commonjsGlobal.__createBinding||(Object.create?function(ut,ct,dt,ft){ft===void 0&&(ft=dt);var ht=Object.getOwnPropertyDescriptor(ct,dt);(!ht||("get"in
+ht?!ct.__esModule:ht.writable||ht.configurable))&&(ht={enumerable:!0,get:function(){return ct[dt]}}),Object.defineProperty(ut,ft,ht)}:function(ut,ct,dt,ft){ft===void 0&&(ft=dt),ut[ft]=ct[dt]}),s=commonjsGloba
+l&&commonjsGlobal.__setModuleDefault||(Object.create?function(ut,ct){Object.defineProperty(ut,"default",{enumerable:!0,value:ct})}:function(ut,ct){ut.default=ct}),a=commonjsGlobal&&commonjsGlobal.__importStar
+||function(ut){if(ut&&ut.__esModule)return ut;var ct={};if(ut!=null)for(var dt in ut)dt!=="default"&&Object.prototype.hasOwnProperty.call(ut,dt)&&o(ct,ut,dt);return
+s(ct,ut),ct};Object.defineProperty(i,"__esModule",{value:!0}),i.AudioNodeVAD=i.MicVAD=i.getDefaultRealTimeVADOptions=i.ort=i.DEFAULT_MODEL=void 0;const
+_=a(ortWeb_minExports),$=defaultModelFetcher$1,_e=frameProcessor,tt=logging,st=messages,it=models,nt=resampler;i.DEFAULT_MODEL="legacy",i.ort=_;const et="vad.worklet.bundle.min.js",j="silero_vad_v5.onnx",rt="
+silero_vad_legacy.onnx",ot=ut=>({...ut==="v5"?_e.defaultV5FrameProcessorOptions:_e.defaultLegacyFrameProcessorOptions,onFrameProcessed:(dt,ft)=>{},onVADMisfire:()=>{tt.log.debug("VAD
+misfire")},onSpeechStart:()=>{tt.log.debug("Detected speech start")},onSpeechEnd:()=>{tt.log.debug("Detected speech end")},onSpeechRealStart:()=>{tt.log.debug("Detected real speech
+start")},baseAssetPath:"https://cdn.jsdelivr.net/npm/@ricky0123/vad-web@latest/dist/",onnxWASMBasePath:"https://cdn.jsdelivr.net/npm/onnxruntime-web@1.14.0/dist/",stream:void 0,ortConfig:void
+0,model:ut,workletOptions:{}});i.getDefaultRealTimeVADOptions=ot;class at{static async new(ct={}){const
+dt={...(0,i.getDefaultRealTimeVADOptions)(ct.model??i.DEFAULT_MODEL),...ct};(0,_e.validateOptions)(dt);let ft;dt.stream===void 0?ft=await
+navigator.mediaDevices.getUserMedia({audio:{...dt.additionalAudioConstraints,channelCount:1,echoCancellation:!0,autoGainControl:!0,noiseSuppression:!0}}):ft=dt.stream;const ht=new AudioContext,bt=new
+MediaStreamAudioSourceNode(ht,{mediaStream:ft}),yt=await lt.new(ht,dt);return yt.receive(bt),new at(dt,ht,ft,yt,bt)}constructor(ct,dt,ft,ht,bt,yt=!1){this.options=ct,this.audioContext=dt,this.stream=ft,this.a
+udioNodeVAD=ht,this.sourceNode=bt,this.listening=yt,this.pause=()=>{this.audioNodeVAD.pause(),this.listening=!1},this.start=()=>{this.audioNodeVAD.start(),this.listening=!0},this.destroy=()=>{this.listening&&
+this.pause(),this.options.stream===void 0&&this.stream.getTracks().forEach(mt=>mt.stop()),this.sourceNode.disconnect(),this.audioNodeVAD.destroy(),this.audioContext.close()},this.setOptions=mt=>{this.audioNod
+eVAD.setFrameProcessorOptions(mt)}}}i.MicVAD=at;class lt{static async new(ct,dt={}){const
+ft={...(0,i.getDefaultRealTimeVADOptions)(dt.model??i.DEFAULT_MODEL),...dt};(0,_e.validateOptions)(ft),i.ort.env.wasm.wasmPaths=ft.onnxWASMBasePath,ft.ortConfig!==void 0&&ft.ortConfig(i.ort);const
+ht=ft.model==="v5"?j:rt,bt=ft.baseAssetPath+ht,yt=ft.model==="v5"?it.SileroV5.new:it.SileroLegacy.new;let mt;try{mt=await yt(i.ort,()=>(0,$.defaultModelFetcher)(bt))}catch(wt){throw
+console.error(`Encountered an error while loading model file ${bt}`),wt}const gt=new _e.FrameProcessor(mt.process,mt.reset_state,{frameSamples:ft.frameSamples,positiveSpeechThreshold:ft.positiveSpeechThreshol
+d,negativeSpeechThreshold:ft.negativeSpeechThreshold,redemptionFrames:ft.redemptionFrames,preSpeechPadFrames:ft.preSpeechPadFrames,minSpeechFrames:ft.minSpeechFrames,submitUserSpeechOnPause:ft.submitUserSpeec
+hOnPause}),vt=new lt(ct,ft,gt);return await vt.setupAudioNode(),vt}constructor(ct,dt,ft){this.ctx=ct,this.options=dt,this.bufferIndex=0,this.pause=()=>{this.frameProcessor.pause(this.handleFrameProcessorEvent
+)},this.start=()=>{this.frameProcessor.resume()},this.receive=ht=>{ht.connect(this.audioNode)},this.processFrame=async ht=>{await
+this.frameProcessor.process(ht,this.handleFrameProcessorEvent)},this.handleFrameProcessorEvent=ht=>{switch(ht.msg){case st.Message.FrameProcessed:this.options.onFrameProcessed(ht.probs,ht.frame);break;case
+st.Message.SpeechStart:this.options.onSpeechStart();break;case st.Message.SpeechRealStart:this.options.onSpeechRealStart();break;case st.Message.VADMisfire:this.options.onVADMisfire();break;case
+st.Message.SpeechEnd:this.options.onSpeechEnd(ht.audio);break}},this.destroy=()=>{var ht;this.audioNode instanceof AudioWorkletNode&&this.audioNode.port.postMessage({message:st.Message.SpeechStop}),this.audio
+Node.disconnect(),(ht=this.gainNode)==null||ht.disconnect()},this.setFrameProcessorOptions=ht=>{this.frameProcessor.options={...this.frameProcessor.options,...ht}},this.frameProcessor=ft}async
+setupAudioNode(){if("audioWorklet"in this.ctx&&typeof AudioWorkletNode=="function")try{const ht=this.options.baseAssetPath+et;await this.ctx.audioWorklet.addModule(ht);const
+bt=this.options.workletOptions??{};bt.processorOptions={...bt.processorOptions??{},frameSamples:this.options.frameSamples},this.audioNode=new
+AudioWorkletNode(this.ctx,"vad-helper-worklet",bt),this.audioNode.port.onmessage=async yt=>{var mt;switch((mt=yt.data)==null?void 0:mt.message){case st.Message.AudioFrame:let gt=yt.data.data;gt instanceof
+ArrayBuffer||(gt=new ArrayBuffer(yt.data.data.byteLength),new Uint8Array(gt).set(new Uint8Array(yt.data.data)));const vt=new Float32Array(gt);await
+this.processFrame(vt);break}};return}catch(ht){console.log("AudioWorklet setup failed, falling back to ScriptProcessor",ht)}this.resampler=new
+nt.Resampler({nativeSampleRate:this.ctx.sampleRate,targetSampleRate:16e3,targetFrameSize:this.options.frameSamples??480});const
+dt=4096;this.audioNode=this.ctx.createScriptProcessor(dt,1,1),this.gainNode=this.ctx.createGain(),this.gainNode.gain.value=0;let ft=!1;this.audioNode.onaudioprocess=async ht=>{if(!ft){ft=!0;try{const
+bt=ht.inputBuffer.getChannelData(0);if(ht.outputBuffer.getChannelData(0).fill(0),this.resampler){const mt=this.resampler.process(bt);for(const gt of mt)await
+this.processFrame(gt)}}catch(bt){console.error("Error processing audio:",bt)}finally{ft=!1}}},this.audioNode.connect(this.gainNode),this.gainNode.connect(this.ctx.destination)}}i.AudioNodeVAD=lt})(realTimeVad
+);(function(i){Object.defineProperty(i,"__esModule",{value:!0}),i.getDefaultRealTimeVADOptions=i.MicVAD=i.DEFAULT_MODEL=i.AudioNodeVAD=i.utils=i.NonRealTimeVAD=i.Message=i.FrameProcessor=i.defaultModelFetcher
+=i.baseAssetPath=void 0;var o=assetPath;Object.defineProperty(i,"baseAssetPath",{enumerable:!0,get:function(){return o.baseAssetPath}});var
+s=defaultModelFetcher$1;Object.defineProperty(i,"defaultModelFetcher",{enumerable:!0,get:function(){return s.defaultModelFetcher}});var
+a=frameProcessor;Object.defineProperty(i,"FrameProcessor",{enumerable:!0,get:function(){return a.FrameProcessor}});var _=messages;Object.defineProperty(i,"Message",{enumerable:!0,get:function(){return
+_.Message}});var $=nonRealTimeVad;Object.defineProperty(i,"NonRealTimeVAD",{enumerable:!0,get:function(){return $.NonRealTimeVAD}});const
+_e=utils;i.utils={audioFileToArray:_e.audioFileToArray,minFramesForTargetMS:_e.minFramesForTargetMS,arrayBufferToBase64:_e.arrayBufferToBase64,encodeWAV:_e.encodeWAV};var
+tt=realTimeVad;Object.defineProperty(i,"AudioNodeVAD",{enumerable:!0,get:function(){return tt.AudioNodeVAD}}),Object.defineProperty(i,"DEFAULT_MODEL",{enumerable:!0,get:function(){return
+tt.DEFAULT_MODEL}}),Object.defineProperty(i,"MicVAD",{enumerable:!0,get:function(){return tt.MicVAD}}),Object.defineProperty(i,"getDefaultRealTimeVADOptions",{enumerable:!0,get:function(){return
+tt.getDefaultRealTimeVADOptions}})})(dist);class TaskQueue{constructor(o=3e3){xt(this,"queue",[]);xt(this,"running",!1);xt(this,"taskInterval");xt(this,"pendingComplete",!1);xt(this,"activeTasks",new
+Set);this.taskInterval=o}addTask(o){this.queue.push(o),this.runNextTask()}clearQueue(){this.queue=[],this.activeTasks.clear(),this.running=!1}async
+runNextTask(){if(this.running||this.queue.length===0){this.queue.length===0&&this.activeTasks.size===0&&this.pendingComplete&&(this.pendingComplete=!1,await new
+Promise(s=>setTimeout(s,this.taskInterval)));return}this.running=!0;const o=this.queue.shift();if(o){const s=o();this.activeTasks.add(s);try{await s,await new
+Promise(a=>setTimeout(a,this.taskInterval))}catch(a){console.error("Task Queue Error",a)}finally{this.activeTasks.delete(s),this.running=!1,this.runNextTask()}}}hasTask(){return
+this.queue.length>0||this.activeTasks.size>0||this.running}waitForCompletion(){return this.pendingComplete=!0,new Promise(o=>{const s=()=>{this.hasTask()?setTimeout(s,100):o()};s()})}}const
+audioTaskQueue=new TaskQueue(20),ScreenCaptureContext=reactExports.createContext(void 0);function
+ScreenCaptureProvider({children:i}){const{t:o}=useTranslation(),[s,a]=reactExports.useState(null),[_,$]=reactExports.useState(!1),[_e,tt]=reactExports.useState(""),st=async()=>{try{let
+nt;if(window.electron){const j={video:{mandatory:{chromeMediaSource:"desktop",chromeMediaSourceId:await
+window.electron.ipcRenderer.invoke("get-screen-capture"),minWidth:1280,maxWidth:1280,minHeight:720,maxHeight:720}},audio:!1};nt=await navigator.mediaDevices.getUserMedia(j)}else{const
+et={video:!0,audio:!1};nt=await navigator.mediaDevices.getDisplayMedia(et)}a(nt),$(!0),tt("")}catch(nt){tt(o("error.failedStartScreenCapture")),toaster.create({title:`${o("error.failedStartScreenCapture")}:
+${nt}`,type:"error",duration:2e3}),console.error(nt)}},it=()=>{s&&(s.getTracks().forEach(nt=>nt.stop()),a(null),$(!1))};return
+jsxRuntimeExports.jsx(ScreenCaptureContext.Provider,{value:{stream:s,isStreaming:_,error:_e,startCapture:st,stopCapture:it},children:i})}const useScreenCaptureContext=()=>{const
+i=reactExports.useContext(ScreenCaptureContext);if(i===void 0)throw new Error("useScreenCaptureContext must be used within a ScreenCaptureProvider");return i};function
+useMediaCapture(){const{t:i}=useTranslation(),{stream:o}=useCamera(),{stream:s}=useScreenCaptureContext(),a=reactExports.useCallback(()=>{const
+tt=localStorage.getItem(IMAGE_COMPRESSION_QUALITY_KEY);if(tt){const st=parseFloat(tt);if(!Number.isNaN(st)&&st>=.1&&st<=1)return st}return
+DEFAULT_IMAGE_COMPRESSION_QUALITY},[]),_=reactExports.useCallback(()=>{const tt=localStorage.getItem(IMAGE_MAX_WIDTH_KEY);if(tt){const st=parseInt(tt,10);if(!Number.isNaN(st)&&st>0)return st}return
+DEFAULT_IMAGE_MAX_WIDTH},[]),$=reactExports.useCallback(async(tt,st)=>{if(!tt)return console.warn(`No ${st} stream available`),null;const it=tt.getVideoTracks()[0];if(!it)return console.warn(`No video track
+in ${st} stream`),null;const nt=new ImageCapture(it);try{const et=await nt.grabFrame(),j=document.createElement("canvas");let{width:rt,height:ot}=et;const
+at=_();rt>at&&(ot=at/rt*ot,rt=at),j.width=rt,j.height=ot;const lt=j.getContext("2d");if(!lt)return console.error("Failed to get canvas context"),null;lt.drawImage(et,0,0);const ut=a();return
+j.toDataURL("image/jpeg",ut)}catch(et){return console.error(`Error capturing ${st} frame:`,et),toaster.create({title:`${i("error.failedCapture",{source:st})}:
+${et}`,type:"error",duration:2e3}),null}},[i,a,_]);return{captureAllMedia:reactExports.useCallback(async()=>{const tt=[];if(o){const st=await
+$(o,"camera");st&&tt.push({source:"camera",data:st,mime_type:"image/jpeg"})}if(s){const st=await $(s,"screen");st&&tt.push({source:"screen",data:st,mime_type:"image/jpeg"})}return console.log("images:
+",tt),tt},[o,s,$])}}function useSendAudio(){const{sendMessage:i}=useWebSocket(),{captureAllMedia:o}=useMediaCapture();return{sendAudioPartition:reactExports.useCallback(async a=>{for(let
+_e=0;_e<a.length;_e+=4096){const tt=Math.min(_e+4096,a.length),st=a.slice(_e,tt);i({type:"mic-audio-data",audio:Array.from(st)})}const $=await o();i({type:"mic-audio-end",images:$})},[i,o])}}var
+AiStateEnum=(i=>(i.IDLE="idle",i.THINKING_SPEAKING="thinking-speaking",i.INTERRUPTED="interrupted",i.LOADING="loading",i.LISTENING="listening",i.WAITING="waiting",i))(AiStateEnum||{});const
+initialState="loading",AiStateContext=reactExports.createContext(null);function
+AiStateProvider({children:i}){const[o,s]=reactExports.useState(initialState),[a,_]=reactExports.useState(!1),$=reactExports.useRef(null),_e=reactExports.useCallback(nt=>{const et=typeof nt=="function"?nt(o):n
+t;et==="waiting"?o!=="thinking-speaking"&&(s(et),$.current&&clearTimeout($.current),$.current=setTimeout(()=>{s("idle"),$.current=null},2e3)):(s(et),$.current&&(clearTimeout($.current),$.current=null))},[o]),
+tt=reactExports.useMemo(()=>({isIdle:o==="idle",isThinkingSpeaking:o==="thinking-speaking",isInterrupted:o==="interrupted",isLoading:o==="loading",isListening:o==="listening",isWaiting:o==="waiting"}),[o]),st
+=reactExports.useCallback(()=>{_e("idle")},[_e]);reactExports.useEffect(()=>()=>{$.current&&clearTimeout($.current)},[]);const
+it=reactExports.useMemo(()=>({aiState:o,setAiState:_e,backendSynthComplete:a,setBackendSynthComplete:_,...tt,resetState:st}),[o,_e,a,tt,st]);return
+jsxRuntimeExports.jsx(AiStateContext.Provider,{value:it,children:i})}function useAiState(){const i=reactExports.useContext(AiStateContext);if(!i)throw new Error("useAiState must be used within a
+AiStateProvider");return i}const DEFAULT_VAD_SETTINGS={positiveSpeechThreshold:50,negativeSpeechThreshold:35,redemptionFrames:35},DEFAULT_VAD_STATE={micOn:!1,autoStopMic:!1,autoStartMicOn:!1,autoStartMicOnCon
+vEnd:!1},VADContext=reactExports.createContext(null);function VADProvider({children:i}){const{t:o}=useTranslation(),s=reactExports.useRef(null),a=reactExports.useRef(0),_=reactExports.useRef("idle"),[$,_e]=us
+eLocalStorage("micOn",DEFAULT_VAD_STATE.micOn),tt=reactExports.useRef(!0),[st,it]=useLocalStorage("autoStopMic",DEFAULT_VAD_STATE.autoStopMic),[nt,et]=useLocalStorage("vadSettings",DEFAULT_VAD_SETTINGS),[j,rt
+]=useLocalStorage("autoStartMicOn",DEFAULT_VAD_STATE.autoStartMicOn),ot=reactExports.useRef(!1),[at,lt]=useLocalStorage("autoStartMicOnConvEnd",DEFAULT_VAD_STATE.autoStartMicOnConvEnd),ut=reactExports.useRef(
+!1),[,ct]=reactExports.useReducer(Vt=>Vt+1,0),{interrupt:dt}=useInterrupt(),{sendAudioPartition:ft}=useSendAudio(),{setSubtitleText:ht}=reactExports.useContext(SubtitleContext),{aiState:bt,setAiState:yt}=reac
+tExports.useContext(AiStateContext),mt=reactExports.useRef(dt),gt=reactExports.useRef(ft),vt=reactExports.useRef(bt),wt=reactExports.useRef(ht),Ct=reactExports.useRef(yt),kt=reactExports.useRef(!1);reactExpor
+ts.useEffect(()=>{vt.current=bt},[bt]),reactExports.useEffect(()=>{mt.current=dt},[dt]),reactExports.useEffect(()=>{gt.current=ft},[ft]),reactExports.useEffect(()=>{wt.current=ht},[ht]),reactExports.useEffect
+(()=>{Ct.current=yt},[yt]),reactExports.useEffect(()=>{tt.current=st},[]),reactExports.useEffect(()=>{ot.current=j},[]),reactExports.useEffect(()=>{ut.current=at},[]);const
+It=reactExports.useCallback(Vt=>{a.current=Vt,ct()},[]),Pt=reactExports.useCallback(()=>{console.log("Speech started - saving current
+state"),_.current=vt.current,kt.current=!0},[]),St=reactExports.useCallback(()=>{console.log("Real speech confirmed - checking if need to
+interrupt"),_.current==="thinking-speaking"&&(console.log("Interrupting AI speech due to user
+speaking"),mt.current()),Ct.current("listening")},[]),Rt=reactExports.useCallback(Vt=>{Vt.isSpeech>a.current&&It(Vt.isSpeech)},[]),At=reactExports.useCallback(Vt=>{kt.current&&(console.log("Speech
+ended"),audioTaskQueue.clearQueue(),tt.current?sr():console.log("Auto stop mic is OFF, keeping mic
+active"),It(0),gt.current(Vt),kt.current=!1,Ct.current("thinking-speaking"))},[]),Mt=reactExports.useCallback(()=>{kt.current&&(console.log("VAD misfire
+detected"),It(0),kt.current=!1,Ct.current(_.current),wt.current(o("error.vadMisfire")))},[o]),jt=reactExports.useCallback(Vt=>{et(Vt),s.current&&(sr(),setTimeout(()=>{Kt()},100))},[]),Yt=async()=>{const
+Vt=await dist.MicVAD.new({model:"v5",preSpeechPadFrames:20,positiveSpeechThreshold:nt.positiveSpeechThreshold/100,negativeSpeechThreshold:nt.negativeSpeechThreshold/100,redemptionFrames:nt.redemptionFrames,ba
+seAssetPath:"./libs/",onnxWASMBasePath:"./libs/",onSpeechStart:Pt,onSpeechRealStart:St,onFrameProcessed:Rt,onSpeechEnd:At,onVADMisfire:Mt});s.current=Vt,Vt.start()},Kt=reactExports.useCallback(async()=>{try{s
+.current?(console.log("Starting VAD"),s.current.start()):(console.log("Initializing VAD"),await Yt()),_e(!0)}catch(Vt){console.error("Failed to start
+VAD:",Vt),toaster.create({title:`${o("error.failedStartVAD")}: ${Vt}`,type:"error",duration:2e3})}},[o]),sr=reactExports.useCallback(()=>{console.log("Stopping
+VAD"),s.current?(s.current.pause(),s.current.destroy(),s.current=null,console.log("VAD stopped and destroyed successfully"),It(0)):console.log("VAD instance not found"),_e(!1),kt.current=!1},[]),ar=reactExpor
+ts.useCallback(Vt=>{tt.current=Vt,it(Vt),ct()},[]),Gt=reactExports.useCallback(Vt=>{ot.current=Vt,rt(Vt),ct()},[]),Qt=reactExports.useCallback(Vt=>{ut.current=Vt,lt(Vt),ct()},[]),tr=reactExports.useMemo(()=>(
+{autoStopMic:tt.current,micOn:$,setMicOn:_e,setAutoStopMic:ar,startMic:Kt,stopMic:sr,previousTriggeredProbability:a.current,setPreviousTriggeredProbability:It,settings:nt,updateSettings:jt,autoStartMicOn:ot.c
+urrent,setAutoStartMicOn:Gt,autoStartMicOnConvEnd:ut.current,setAutoStartMicOnConvEnd:Qt}),[$,Kt,sr,nt,jt]);return jsxRuntimeExports.jsx(VADContext.Provider,{value:tr,children:i})}function useVAD(
